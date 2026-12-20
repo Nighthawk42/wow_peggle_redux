@@ -2,6 +2,12 @@
 
 All notable changes to Peggle Redux. Versions follow [Semantic Versioning](https://semver.org/) and are independent of WoW client versions. The original addon's history (Peggle 1.0 to 1.02) is in `original/CHANGELOG`.
 
+## [1.0.1] - 2026-12-20
+
+- **Current clients**: Updated for Retail 12.1.7. WoW Forever is no longer marked as a beta client.
+- **Chat messages**: Score brags and Peggle Loot announcements now use `C_ChatInfo.SendChatMessage`. They caused a Lua error on clients where Blizzard's deprecated API fallbacks are turned off.
+- **Libraries**: The download includes the latest Ace3, LibDataBroker and LibDBIcon.
+
 ## [1.0.0] - 2026-10-22
 
 - **Peggle Redux**: First release as its own addon (`PeggleRedux`). It can be installed alongside the original Peggle; `/pegredux` always opens this one.

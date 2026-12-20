@@ -221,7 +221,6 @@ _G.GetRaidRosterInfo = function(i) return "Raider" .. i end
 _G.UnitIsGroupLeader = function() return true end
 _G.UnitIsGroupAssistant = function() return false end
 _G.GetChannelName = function(id) if id == 5 then return 5, "mychannel" end return 0, nil end
-_G.SendChatMessage = function(msg, chatType, _, target) H.chat[#H.chat + 1] = "SEND " .. tostring(chatType) .. " " .. tostring(target) .. ": " .. msg end
 _G.PlaySoundFile = function(path) if type(path) ~= "string" then report("SOUND", tostring(path)) end H.sounds = H.sounds + 1; return true end
 _G.PlaySound = function() return true end
 _G.SOUNDKIT = setmetatable({}, { __index = function() return 1 end })
@@ -234,6 +233,7 @@ _G.C_Timer = {
 }
 H.timers = {}
 _G.C_ChatInfo = {
+    SendChatMessage = function(msg, chatType, _, target) H.chat[#H.chat + 1] = "SEND " .. tostring(chatType) .. " " .. tostring(target) .. ": " .. msg end,
     InChatMessagingLockdown = function() return false end,
     RegisterAddonMessagePrefix = function() return true end,
     SendAddonMessage = noop,
@@ -252,7 +252,7 @@ _G.ChatFrame_RemoveMessageEventFilter = noop
 _G.ChatFrameUtil = nil
 _G.Settings = { RegisterCanvasLayoutCategory = function() return { ID = 1 } end, RegisterAddOnCategory = noop, OpenToCategory = noop }
 _G.GetLocale = function() return "enUS" end
-_G.GetBuildInfo = function() return "12.1.0", "1", "", 120100 end
+_G.GetBuildInfo = function() return "12.1.7", "1", "", 120107 end
 _G.WOW_PROJECT_ID, _G.WOW_PROJECT_MAINLINE = 1, 1
 _G.ACHIEVEMENT_UNLOCKED = "Achievement Earned"
 _G.TOOLTIP_TALENT_LEARN = "Click to learn"

@@ -1,6 +1,6 @@
-## Interface: 120100, 120105, 50504, 38002, 20506, 11509, 16001
+## Interface: 120107, 50504, 38002, 20506, 11509, 16001
 ## Title: Peggle Redux
-## Version: 1.0.0
+## Version: 1.0.1
 ## Notes: The popular game Peggle, rebuilt for modern World of Warcraft!
 ## Author: Nighthawk42 (original game by PopCap Games, Inc.)
 ## X-Website: https://github.com/Nighthawk42/wow_peggle_redux

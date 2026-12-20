@@ -75,7 +75,7 @@ end
 -- Plain chat (brag, PeggleLoot announcements and results).
 function Comm.Chat(text, chatType, channel)
     sendOrQueue(function()
-        SendChatMessage(text, chatType, nil, channel)
+        C_ChatInfo.SendChatMessage(text, chatType, nil, channel)
     end)
 end
 
